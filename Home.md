@@ -8,7 +8,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 |팀장,프론트엔드 담당 ✨|백엔드 담당🎢|프론트엔드 담당 ✨|프론트엔드 담당 ✨|백엔드 담당🎢|
 ## 와이어프레임
-![ex_screenshot]("https://spartanbcamp-ai.slack.com/files/U02PZSKBKN3/F02S5S5KQ76/image.png")
+![image](https://user-images.githubusercontent.com/56148289/147547677-4c58e944-b326-4c1e-a326-daa372eb55b3.png)
 
 
 ## 기능
