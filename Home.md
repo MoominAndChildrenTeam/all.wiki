@@ -41,7 +41,7 @@
 
  
 ## 아키텍처
-<img width="1152" alt="Frame 1" src="https://user-images.githubusercontent.com/56148289/147572548-54bf18f8-087c-4117-b0a7-9b63fe7b3797.png">
+<img alt="Frame 1" src="https://user-images.githubusercontent.com/56148289/147572548-54bf18f8-087c-4117-b0a7-9b63fe7b3797.png" width="600" height="500">
 
 ## 기술 스택
 - Front-End
